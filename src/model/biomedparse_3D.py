@@ -64,8 +64,6 @@ class MaskFormerHead(nn.Module):
         ]
 
     def encode_prompts(self, text, eval=True):
-        self.predictor.language_encoder.get_text_embeddings(self.classes, is_eval=eval)
-        
         extra = {}
 
         logit_scale = self.predictor.language_encoder.logit_scale
